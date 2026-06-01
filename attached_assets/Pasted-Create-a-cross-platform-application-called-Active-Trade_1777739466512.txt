@@ -1,0 +1,54 @@
+Create a cross‑platform application called “Active Trader Intelligence Platform” for active crypto and derivatives traders. This is a new project; do not reuse code from previous apps. The goal is to deliver near real‑time analytics, risk management, and behavioral insights across spot, futures, options, and even traditional accounts. 
+
+Core Requirements:
+
+1. **Cross‑Platform Architecture**
+   – Build with a framework that outputs native mobile apps (Android/iOS) and a responsive web application from a single codebase (e.g., Flutter or React Native with Expo Web).  
+   – Ensure consistent UI/UX across platforms and optimize performance to handle streaming data.
+
+2. **Multi‑Account Aggregation**
+   – Allow users to link multiple crypto exchanges (Binance, Bybit, OKX), broker accounts (where possible via public APIs), and bank accounts (for cash balance tracking).  
+   – Support manual CSV/Excel import for platforms lacking APIs. Parse date, instrument type (spot, futures, options), symbol, side (buy/sell), quantity, price, fees, and realised PnL.  
+   – Store transactions in a unified ledger that distinguishes realised and unrealised PnL. Provide reconciliation tools to detect missing trades and wrong cost bases.
+
+3. **Real‑Time and Historical Data**
+   – Use public WebSocket feeds where available for order‑book depth, trades, and funding rates. Implement fallback providers if a feed fails.  
+   – Combine high‑frequency updates (every second) with cached historical data to calculate intraday and daily PnL, equity curves, drawdown, and risk metrics.  
+   – Provide per‑instrument and per‑strategy analytics (spot, futures, options) with toggles to view realised vs. unrealised PnL.
+
+4. **Advanced Analytics Modules**
+   – **Order‑Flow Analytics**: Footprint charts, delta distribution, liquidity heatmaps, large‑order detection, liquidation maps.  
+   – **Risk Management**: Margin usage, liquidation thresholds, leverage, funding cost tracking, volatility metrics (ATR, historical volatility).  
+   – **Behavioral Insights**: Win/loss rates, average trade duration, slippage, risk‑reward ratios, and psychological metrics (e.g., tendency to hold losers too long).  
+   – **Algo Backtesting & Simulation**: Provide a sandbox for users to backtest simple strategies on historical data (tick resolution where available). Allow CSV import of backtests; display equity curve, drawdown, Sharpe ratio, and max adverse excursion.
+
+5. **AI‑Driven Recommendations**
+   – Offer contextual suggestions: when funding rates are high, highlight potential carry trades; when a user over‑allocates to one asset, suggest diversification; when volatility spikes, recommend position sizing adjustments.  
+   – Use explainable AI techniques; clearly show the data used in each recommendation and include a disclaimer that this is not financial advice.
+
+6. **User Experience**
+   – Offer Light, Dark, and High‑Contrast themes.  
+   – Localize to English, Spanish, and Arabic, with full right‑to‑left support for Arabic.  
+   – Design a dashboard with customizable widgets: market overview, portfolio allocation, live PnL chart, risk status, and recent trades. Allow users to rearrange widgets and save layouts.
+
+7. **Pricing Tiers**
+   – **Lite (Free)**: Limited account connections, basic real‑time data (updates every 5–10 s), basic PnL and portfolio overview, limited order‑flow metrics.  
+   – **Pro**: More account connections, 1‑second data updates, full analytics modules, AI recommendations, backtesting tools.  
+   – **Enterprise/HFT**: Placeholder for ultra‑low‑latency feeds and co‑location integrations. Mark as “Coming Soon; professional infrastructure required.”
+
+8. **Security & Compliance**
+   – Store API keys locally with encryption. Never transmit keys to your servers. Use OAuth where available.  
+   – Provide clear privacy policies. Support data export and deletion.  
+   – Warn users that any automated suggestions are educational and not regulated financial advice.
+
+9. **Implementation Plan**
+   – Outline the project structure, including data connectors, streaming services, analytics engine, UI components, and state management.  
+   – Identify which features can be implemented with free/public APIs and which require premium data. Mark the latter clearly as “Limited until premium integration.”  
+   – Deliver a roadmap with milestones: MVP (Lite tier), Pro enhancements, AI integration, and HFT infrastructure placeholder.
+
+10. **Testing & Validation**
+   – Implement unit tests for PnL calculations, data import parsers, and risk metrics.  
+   – Create a simulation mode to feed historical data streams and validate dashboard responsiveness.  
+   – Include a “Diagnostics” panel showing API status, data latency, and last update time.
+
+This app should empower active traders with near real‑time insights, comprehensive risk management, and AI‑driven behavioural feedback, while clearly communicating the limitations of free data sources and non‑professional infrastructure.

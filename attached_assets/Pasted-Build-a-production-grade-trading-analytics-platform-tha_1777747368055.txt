@@ -1,0 +1,327 @@
+Build a **production-grade trading analytics platform** that works as:
+
+* Android app (native-like performance)
+* Responsive web app
+* SEO-friendly website
+
+Do NOT build a WebView wrapper.
+
+---
+
+# 🎯 CORE PRODUCT IDEA
+
+This is NOT a PnL tracker.
+
+This is a **Trader Behavior Intelligence System** that answers:
+
+* What did the trader do?
+* What patterns exist?
+* What behavior is making or losing money?
+* Is performance repeatable or random?
+
+---
+
+# 🧠 CORE SYSTEM: TRADER BEHAVIOR ENGINE
+
+Build a **behavior intelligence engine** that converts raw trades into insights.
+
+## 1. Performance Metrics (Base Layer)
+
+* Realized PnL
+* Unrealized PnL
+* Fees + funding
+* Net PnL
+* Win rate
+* Expectancy
+* Profit factor
+
+## 2. Behavior Metrics (Critical Layer)
+
+### Overtrading & Activity
+
+* Trades per day / session
+* Turnover ratio
+* Time between trades
+* Overtrading score
+
+### Risk Behavior
+
+* Avg position size vs account
+* Position size drift
+* Leverage drift
+* Concentration risk
+
+### Discipline
+
+* Stop-loss adherence %
+* Take-profit adherence %
+* Rule-follow rate %
+
+### Execution Quality
+
+* Avg winner vs avg loser
+* Hold time (winner vs loser)
+* MFE / MAE capture
+* Early exit vs late exit patterns
+
+### Emotional Patterns (derived, NOT guessed)
+
+* Post-win aggression
+* Post-loss aggression
+* Revenge trading signals
+* FOMO patterns
+* Hesitation patterns
+
+---
+
+## 3. Behavior Tagging System
+
+Allow tagging per trade/day:
+
+* FOMO
+* Revenge
+* Overconfidence
+* Hesitation
+* Oversizing
+* News-driven
+* Event-driven
+* Stress / fatigue
+
+These must be:
+
+* Quantified
+* Correlated with performance
+* Shown as impact metrics
+
+---
+
+## 4. Behavior Output (THIS IS WHAT MATTERS)
+
+Generate insights like:
+
+* “Your losses increase 42% after a losing trade”
+* “You cut winners 30% faster than losers”
+* “Your performance improves when trade count < 5/day”
+* “Event-day trading reduces profitability”
+
+---
+
+# 📅 CORE UI: CALENDAR-FIRST SYSTEM
+
+The entire app revolves around a **trading calendar**.
+
+## Required Views:
+
+* Daily
+* Weekly
+* Monthly
+* Year heatmap
+
+## Calendar Cell Must Show:
+
+* Net PnL
+* Trade count
+* Behavior score
+
+## On Click (Drill Down):
+
+* Full trade list
+* Behavior breakdown
+* Tags used
+* Mistakes detected
+* Event overlays
+* Notes
+
+## Critical Feature:
+
+Switch between:
+
+* Raw PnL view
+* Risk-normalized view
+
+---
+
+# 📊 DASHBOARD STRUCTURE (STRICT)
+
+## Top Section (Summary Only)
+
+* Net PnL
+* Risk-adjusted return
+* Discipline score
+* Behavior score
+
+## Middle (MAIN)
+
+* Calendar (primary navigation)
+
+## Bottom
+
+* Behavior insights
+* Top mistakes
+* Best patterns
+
+---
+
+# 🌐 MULTI-SOURCE DATA SYSTEM
+
+## 1. Exchange Data
+
+Use:
+
+* Binance
+* Crypto.com
+
+Data:
+
+* Trades
+* Orders
+* Positions
+* Funding
+* Fees
+
+---
+
+## 2. Market + Fundamental Data
+
+Use:
+
+* CoinGecko
+* DefiLlama
+* GitHub
+
+Show:
+
+* Market data
+* Token info
+* TVL / DeFi metrics
+* Development activity
+
+---
+
+## 3. API HEALTH SYSTEM (UNIQUE FEATURE)
+
+Build a **Source Health Dashboard**
+
+Track:
+
+* Latency
+* Success rate
+* Last update time
+* WebSocket health
+* Fallback usage
+
+Status labels:
+
+* Operational
+* Delayed
+* Degraded
+* Outage
+* Stale
+
+---
+
+# 📰 NEWS SYSTEM (CONTROLLED, NOT NOISY)
+
+Display only:
+
+* Top 3 relevant to user portfolio
+* Top 3 exchange-related
+* Top 3 macro events (24h)
+
+Each item:
+
+* Source
+* Time
+* Asset relevance
+* 1-line explanation
+
+Sources priority:
+
+1. Official exchange news
+2. Research pages
+3. Market data providers
+4. Optional paid APIs
+
+---
+
+# 🌍 MACRO CALENDAR INTEGRATION
+
+Use:
+
+* Trading Economics
+
+Features:
+
+* High-impact events only
+* Timezone adjusted
+* Forecast vs actual
+* Event overlay on trading calendar
+
+---
+
+# 🧱 ARCHITECTURE
+
+## Recommended Stack:
+
+* Frontend: Expo (React Native + Web)
+* Backend: Node.js / Python
+* DB: PostgreSQL
+* Realtime: WebSockets
+
+---
+
+# 🔐 SECURITY (MANDATORY)
+
+* NO API keys in frontend
+* Use backend vault
+* Read-only keys default
+* Encryption at rest + transit
+* Rate limiting
+* API fallback logic
+
+Follow:
+
+* OWASP standards
+
+---
+
+# 🎨 UX RULES
+
+* Calendar-first navigation
+* No clutter
+* No vanity metrics
+* Fast filtering
+* Mobile-first design
+
+Charts:
+
+* Line / bar / scatter only
+* No gauges or 3D charts
+
+---
+
+# 📦 FINAL OUTPUT REQUIRED
+
+Provide:
+
+1. Full app architecture
+2. Screens & navigation map
+3. Behavior engine logic
+4. Data flow diagram
+5. API integrations list
+6. Fallback strategy
+7. Key metrics definitions
+8. UI improvements vs standard tools
+9. Monetization-ready features
+
+---
+
+# ⚠️ IMPORTANT
+
+This product must feel like:
+
+* A trading coach
+* A performance auditor
+* A behavioral psychologist
+
+NOT just a dashboard.

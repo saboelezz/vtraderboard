@@ -1,0 +1,477 @@
+Add this update to the previous TraderBoard repair and upgrade prompt.
+
+The app name is:
+
+TraderBoard
+
+I want the dashboard experience to take suitable inspiration from Sellerboard’s dashboard style, especially the parts that fit TraderBoard’s idea.
+
+Important:
+Do NOT copy Sellerboard exactly.
+Do NOT clone their UI or branding.
+Use only compatible ideas:
+- clean tile-based KPI layout
+- period comparison
+- soft color coding
+- compact business dashboard feeling
+- drill-down analytics
+- heatmap-style analysis
+- configurable dashboard sections
+- clear cost / PnL / behavior breakdowns
+
+Use Sellerboard only as design inspiration for structure and usability, not as a copied product.
+
+--------------------------------------------------
+1. TRADERBOARD DESIGN DIRECTION
+--------------------------------------------------
+
+TraderBoard should feel like:
+
+- clean SaaS dashboard
+- professional trading performance board
+- behavior analytics control center
+- entrepreneur-style trading cockpit
+
+Avoid:
+- amateur look
+- overly dark backgrounds
+- heavy black theme
+- random neon colors
+- oversized meaningless numbers
+- cluttered dashboards
+- broken spacing
+- weak logo
+
+Use a comfortable color-coded style:
+- green for profit / positive behavior
+- red for loss / risk
+- amber/orange for warning
+- blue for neutral information
+- purple for behavioral insights
+- soft grey/slate for background and separators
+
+The color coding should be comfortable, not aggressive.
+Use soft tones and clear labels.
+
+--------------------------------------------------
+2. SELLERBOARD-STYLE KPI TILES ADAPTED TO TRADERBOARD
+--------------------------------------------------
+
+Create configurable dashboard tiles similar in concept to Sellerboard’s clean period-based KPI tiles, but adapted to traders.
+
+Each tile should represent a time period or selected segment.
+
+Default tiles:
+- Today
+- Yesterday
+- Last 7 Days
+- Month to Date
+- Last Month
+- Selected Period
+
+Each tile can show compact KPIs such as:
+- Net PnL
+- Realized PnL
+- Fees
+- Funding
+- Trade count
+- Win rate
+- Behavior score
+- Risk score
+- Discipline score
+- Best setup
+- Worst mistake
+
+Allow users to configure which KPIs appear in tiles.
+
+Each tile should be clickable.
+Clicking a tile opens a detailed breakdown for that period.
+
+Do not overload each tile.
+Use up to 6 to 8 metrics per tile maximum.
+
+--------------------------------------------------
+3. DASHBOARD TABS INSPIRED BY SELLERBOARD STRUCTURE
+--------------------------------------------------
+
+Add dashboard tabs or sections inspired by Sellerboard’s “Overview / Cost Breakdown / Product Level” logic, but adapted to TraderBoard.
+
+TraderBoard dashboard tabs:
+
+A. Overview
+Shows:
+- calendar
+- KPI tiles
+- net PnL
+- behavior score
+- risk score
+- source health
+- latest insight
+
+B. PnL Breakdown
+Shows:
+- gross PnL
+- fees
+- funding
+- net PnL
+- realized vs unrealized
+- profit by exchange
+- profit by symbol
+- profit by strategy
+
+C. Behavior Breakdown
+Shows:
+- behavior score
+- overtrading
+- post-loss aggression
+- post-win aggression
+- FOMO
+- revenge trading
+- hesitation
+- stop-loss discipline
+- take-profit discipline
+
+D. Strategy / Asset Breakdown
+Shows:
+- performance by asset
+- performance by setup
+- performance by strategy
+- performance by exchange
+- performance by time of day
+
+E. Trends
+Shows:
+- PnL trend
+- behavior trend
+- risk trend
+- win rate trend
+- trade frequency trend
+- fee/funding trend
+
+F. Heatmaps
+Shows:
+- yearly heatmap
+- monthly heatmap
+- weekly heatmap inside the year
+- behavior heatmap
+- risk heatmap
+
+--------------------------------------------------
+4. HEATMAPS REQUIRED
+--------------------------------------------------
+
+Add strong heatmap views.
+
+Required heatmaps:
+
+1. Yearly Heatmap
+- full year view
+- days shown as cells
+- color intensity based on net PnL or behavior score
+- similar concept to GitHub-style yearly heatmap
+- allow toggle between:
+  - PnL
+  - trade count
+  - behavior score
+  - risk score
+  - win rate
+
+2. Monthly Heatmap
+- month calendar view
+- each day color-coded
+- click each day for details
+
+3. Weekly Heatmap in Year
+- show every week of the year
+- summarize:
+  - weekly net PnL
+  - trade count
+  - behavior score
+  - best/worst day
+  - major pattern detected
+
+4. Behavior Heatmap
+- show best and worst behavior periods
+- by hour
+- by weekday
+- by week
+- by month
+
+5. Risk Heatmap
+- show risky days
+- high leverage days
+- high drawdown days
+- high fee/funding damage days
+
+Heatmap color rules:
+- positive = soft green
+- negative = soft red
+- warning = amber
+- neutral = slate/blue
+- no data = light grey
+
+Do not make heatmaps too dark.
+They should be easy to read.
+
+--------------------------------------------------
+5. MANUAL SCROLLABLE TIMELINE SELECTOR
+--------------------------------------------------
+
+Do not forget the timeline selector.
+
+Add a timeline control that users can manually move and scroll.
+
+This should feel like a visual slicer/timeline, not just a dropdown.
+
+Requirements:
+- visible timeline bar
+- horizontal scroll on mobile
+- draggable handles on desktop if possible
+- user can manually select start and end dates
+- user can quickly select common periods
+
+Preset periods:
+- 24 hours
+- today
+- yesterday
+- last 7 days
+- last 30 days
+- current week
+- current month
+- current quarter
+- current year
+- custom range
+
+The selected timeline must control:
+- dashboard tiles
+- calendar
+- heatmaps
+- behavior analysis
+- reports
+- news/macro overlays
+- PnL breakdown
+- source health period view
+
+The selected period should be clearly shown in the top banner.
+
+Add:
+- reset period button
+- compare period option if easy
+- save last selected period
+
+--------------------------------------------------
+6. SELLERBOARD-STYLE PERIOD COMPARISON
+--------------------------------------------------
+
+Add period comparison.
+
+Allow the user to compare:
+- today vs yesterday
+- this week vs last week
+- this month vs last month
+- selected period vs previous period
+- selected period vs same period last year
+
+Show changes as:
+- amount change
+- percentage change
+- direction arrow
+- soft green/red color
+
+Apply this to:
+- Net PnL
+- fees
+- funding
+- win rate
+- trade count
+- behavior score
+- risk score
+- discipline score
+
+--------------------------------------------------
+7. YEAR / MONTH / WEEK / DAY NAVIGATION
+--------------------------------------------------
+
+TraderBoard must allow easy movement across time.
+
+Add navigation for:
+- day view
+- week view
+- month view
+- quarter view
+- year view
+
+Inside year view, show:
+- yearly heatmap
+- weekly summary rows
+- monthly summary cards
+- best week
+- worst week
+- best month
+- worst month
+- strongest behavior period
+- weakest behavior period
+
+Inside month view, show:
+- month heatmap
+- week rows
+- daily cards
+- monthly PnL breakdown
+- monthly behavior breakdown
+
+Inside week view, show:
+- each day
+- session breakdown
+- hourly behavior analysis
+- average trade duration
+- average time between trades
+
+Inside day view, show:
+- timeline of trades
+- trade sequence
+- behavior events
+- post-win/post-loss behavior
+- exact mistakes detected
+- AI day review
+
+--------------------------------------------------
+8. TOP BANNER MENU UPDATE
+--------------------------------------------------
+
+Make the top banner useful and different from the side menu.
+
+Top banner should include:
+- TraderBoard logo
+- selected workspace/account
+- selected timeline period
+- manual timeline selector shortcut
+- language selector
+- theme selector
+- source health status
+- notifications
+- profile/settings shortcut
+
+The top banner should not be crowded.
+Use icons with tooltips where needed.
+
+--------------------------------------------------
+9. SIDE MENU UPDATE
+--------------------------------------------------
+
+Keep side menu foldable.
+
+Side menu sections:
+- Dashboard
+- Calendar
+- Heatmaps
+- Trades
+- Behavior
+- Risk
+- PnL Breakdown
+- Trends
+- Reports
+- News
+- Fundamentals
+- Source Health
+- Settings
+
+Side menu should:
+- fold/unfold
+- show icons
+- show labels when expanded
+- work on mobile as drawer
+- mirror correctly in Arabic RTL
+
+--------------------------------------------------
+10. BEHAVIOR ANALYSIS CONNECTED TO TIMELINE
+--------------------------------------------------
+
+Behavior analysis must fully respond to the selected timeline.
+
+The user should be able to analyze behavior for:
+- 24 hours
+- day
+- week
+- month
+- quarter
+- year
+- custom selected range
+
+Add timeline-aware behavior metrics:
+- average trade duration
+- average time between trades
+- trade frequency by hour
+- best/worst hours
+- best/worst days
+- post-loss aggression
+- post-win aggression
+- overtrading
+- revenge trading
+- FOMO
+- hesitation
+- oversizing
+- stop-loss adherence
+- take-profit adherence
+- holding winners vs losers
+- fee/funding damage
+
+Every behavior insight must mention the period analyzed.
+
+Example:
+“During the selected period, your average time between trades was 11 minutes. After losing trades, your next trade size increased by 32%.”
+
+--------------------------------------------------
+11. LANGUAGE SUPPORT RECHECK
+--------------------------------------------------
+
+Recheck the language system again.
+
+Required languages:
+- English
+- Spanish
+- Arabic
+- Chinese Simplified
+- Russian
+
+Arabic:
+- full RTL
+- mirrored UI
+- sidebar on correct side
+- top banner aligned correctly
+- calendar and heatmaps not broken
+
+Chinese/Russian:
+- correct font fallback
+- no overflow
+- translated menus and labels
+
+The timeline selector, heatmaps, dashboard tiles, top banner, and side menu must all support all languages.
+
+--------------------------------------------------
+12. FINAL QA REQUIREMENT
+--------------------------------------------------
+
+Before marking complete, validate:
+
+- TraderBoard name appears everywhere
+- new logo appears correctly
+- top banner works
+- side menu works
+- side menu folds
+- timeline selector works
+- timeline can be manually moved
+- dashboard tiles update by selected period
+- heatmaps update by selected period
+- yearly heatmap works
+- monthly heatmap works
+- weekly-in-year view works
+- behavior section updates by selected period
+- Arabic RTL works
+- Chinese/Russian do not break UI
+- no screen has cut-off sides
+- no layout overflow
+- mobile layout works
+- desktop layout works
+- app does not show fake data as real data
+
+Do not mark this complete until the application looks professional, organized, and smooth.

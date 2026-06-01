@@ -1,0 +1,64 @@
+You already built the foundation for a crypto trading tracker. Keep the existing mobile app, but extend it to a cross‑platform solution: a responsive web app and a mobile app using a shared codebase (e.g., React Native with Expo or Flutter). Do not convert the project to web only; ensure both platforms work with a single codebase.
+
+Goal:
+Create a crypto portfolio and income‑tracking app that aggregates spot, futures and options trades across multiple exchanges, provides daily realised PnL summaries, supports English, Spanish and Arabic (with right‑to‑left layouts), offers light/dark/high‑contrast themes, and delivers actionable insights.
+
+1. **Cross‑platform architecture**
+   - Use a framework that targets both web and mobile (e.g., React Native with Expo Web or Flutter Web).
+   - Structure the code so that UI components are reusable; platform‑specific code should be minimal.
+   - Ensure the build system can output an Android/iOS app and a web bundle.
+   - Keep the existing app’s functionality intact while adding web support.
+
+2. **Data integration**
+   - Design a data layer that connects to multiple exchanges. For the MVP, support at least three major platforms (e.g., Binance, Bybit and OKX) via public APIs for spot prices and trades.  
+   - For futures and options, implement optional connectors using available free endpoints. If an exchange doesn’t provide free derivative data, mark the feature as “Coming Soon” and do not fabricate data.
+   - Allow manual CSV/Excel uploads for spot, futures and options transactions. Parse date, symbol, quantity, entry/exit price, fees, and trade type (buy/sell, open/close).  
+   - Store all imported transactions in a unified ledger with fields: timestamp, exchange, instrument type (spot/futures/options), asset, position size, direction, entry price, exit price, fees, realized PnL, and remarks.
+
+3. **Daily profit/loss calculation**
+   - Compute daily realised PnL by summing closed trades’ profits/losses per day across all exchanges and instruments.
+   - For open positions, display unrealised PnL separately but do not mix it with realised income.
+   - Include fees and funding rates when calculating futures PnL.
+   - Provide filters: by date range, by exchange, by instrument type, by asset.
+
+4. **Dashboard and analytics**
+   - Redesign the dashboard to show:
+     - total account balance (spot + unrealised PnL)
+     - daily realised PnL graph (7‑day and 30‑day views)
+     - positions breakdown (spot holdings, open futures/contracts, open options)
+     - risk metrics (leverage, margin ratio, Greeks where data is available)
+     - alerts when unrealised PnL or funding costs exceed thresholds.
+   - Avoid clutter; group information into tabs or collapsible cards.
+   - For derivatives, clearly label instrument type, expiry, strike, and Greeks if available.
+   - Add an “Insights” section that highlights trends (e.g., “Your average funding cost increased 15 % this week”) and behavioural tips (e.g., “You close losing trades faster than winning ones; consider reviewing your exit strategy”).
+
+5. **Multilingual and RTL support**
+   - Implement internationalisation (i18n) with a translation library.
+   - Provide complete translations for English, Spanish and Arabic. For Arabic, ensure the entire layout flips to right‑to‑left, including charts, lists and navigation.
+   - Make the language switch accessible from settings; do not auto‑detect without user consent.
+
+6. **Themes and accessibility**
+   - Offer light, dark and high‑contrast themes. High‑contrast mode should increase font sizes, bold labels and provide strong colour differentiation for users with vision impairments.
+   - Ensure charts and tables remain readable across all themes.
+   - Add screen‑reader labels to buttons, icons and charts.
+
+7. **User privacy and security**
+   - Provide the option to use the app without connecting to exchanges; allow users to import files manually.
+   - Securely store API keys on the user’s device or via encrypted secrets; do not transmit to third parties.
+   - Add clear privacy notices explaining data handling.
+
+8. **Testing and reliability**
+   - Implement a data‑provider manager that checks each API’s health and falls back to backup providers if one fails. Display provider status in an “API Status” screen.
+   - Add automated tests for PnL calculations (spot, futures and options) to ensure accuracy.
+   - Show error messages when imports fail or data is incomplete; do not silently display outdated values.
+
+9. **Implementation plan**
+   - Before coding, inspect the current codebase to identify:
+     - which modules must be refactored for cross‑platform support,
+     - where to integrate i18n and theming,
+     - which UI components need RTL handling,
+     - how to abstract the data layer to support multiple exchanges.
+   - Document the plan and highlight any features that cannot be implemented fully with free APIs.
+
+10. **Transparency**
+   - If certain derivative data (e.g., options Greeks, margin liquidation data) is not available for free, create the UI placeholder but label it “Coming Soon – requires paid data source.” Do not fake or estimate these figures.

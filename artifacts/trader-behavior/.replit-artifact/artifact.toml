@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/trader-behavior/"
+title = "Trader Behavior Analytics"
+version = "1.0.0"
+id = "artifacts/trader-behavior"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/trader-behavior/" ]
+localPort = 21568
+
+[services.development]
+run = "pnpm --filter @workspace/trader-behavior run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/trader-behavior", "run", "build" ]
+publicDir = "artifacts/trader-behavior/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21568"
+BASE_PATH = "/trader-behavior/"

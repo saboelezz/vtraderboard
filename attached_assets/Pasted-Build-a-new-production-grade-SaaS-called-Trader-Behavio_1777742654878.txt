@@ -1,0 +1,503 @@
+Build a new production-grade SaaS called “Trader Behavior Analytics SaaS”.
+
+This is not a normal trading dashboard.
+This is a behavior analytics SaaS for traders.
+
+The product must work as:
+- Android app
+- responsive web app
+- public marketing website
+
+Use one scalable codebase where possible. Prefer Expo React Native + Expo Web, or propose a better stack before coding.
+
+MAIN PRODUCT GOAL
+
+Help traders understand:
+- what they traded
+- how much they made or lost
+- why results changed
+- which behaviors are helping
+- which behaviors are destroying performance
+- whether their performance is repeatable or random
+
+The app should analyze trader behavior, daily income, risk patterns, discipline, strategy performance, and market context.
+
+CORE POSITIONING
+
+Do not position this as a PnL tracker only.
+
+Position it as:
+“A behavior analytics and performance intelligence platform for active traders.”
+
+The app must feel like:
+- trading journal
+- performance auditor
+- behavioral coach
+- risk analyst
+- entrepreneur-style trading dashboard
+
+1. CORE USER TYPES
+
+Support:
+- active crypto traders
+- futures traders
+- options traders
+- spot traders
+- entrepreneurs managing trading as a business
+
+Do not build for true institutional HFT with microsecond execution.
+This product is for active traders who need structured behavioral intelligence.
+
+2. MAIN DASHBOARD — CALENDAR FIRST
+
+The main dashboard must be built around an interactive trading calendar.
+
+Required views:
+- day view
+- week view
+- month view
+- yearly heatmap
+
+Each calendar day should show:
+- net PnL
+- realized PnL
+- trade count
+- win/loss result
+- behavior score
+- discipline score
+- major event indicator if relevant
+
+Clicking any day opens a drill-down page showing:
+- all trades for that day
+- gains and losses
+- fees
+- funding costs
+- net result
+- trade duration
+- asset / symbol
+- exchange
+- strategy
+- tags
+- mistakes
+- behavior notes
+- macro/news events that happened that day
+- AI-generated day review
+
+The calendar should be the main navigation tool, not just a widget.
+
+Avoid big meaningless hero numbers.
+Use compact summaries and let the user click into details.
+
+3. TRADER BEHAVIOR ENGINE
+
+Build a behavior analytics engine that calculates:
+
+Performance metrics:
+- realized PnL
+- unrealized PnL
+- net PnL after fees
+- funding cost
+- win rate
+- profit factor
+- expectancy
+- average winner
+- average loser
+- max drawdown
+- best day
+- worst day
+
+Behavior metrics:
+- overtrading score
+- trade frequency
+- trades per day
+- trades per session
+- average time between trades
+- post-win aggressiveness
+- post-loss aggressiveness
+- revenge trading signal
+- FOMO signal
+- hesitation signal
+- oversized trade signal
+- leverage drift
+- position size drift
+- concentration risk
+- stop-loss adherence
+- take-profit adherence
+- rule-follow rate
+- average holding time for winners
+- average holding time for losers
+- early exit pattern
+- late exit pattern
+
+Risk metrics:
+- average risk per trade
+- risk/reward ratio
+- risk exposure by asset
+- risk exposure by exchange
+- leverage by trade
+- liquidation proximity if available
+- margin usage if available
+
+4. BEHAVIOR TAGGING AND JOURNALING
+
+Allow users to tag trades and days with:
+
+- FOMO
+- revenge trade
+- overconfidence
+- hesitation
+- oversizing
+- stress
+- low sleep
+- news-driven
+- event-driven
+- broke plan
+- followed plan
+- emotional exit
+- good setup
+- bad setup
+
+Tags must not be simple notes only.
+The system must quantify their impact.
+
+Example insights:
+- “Trades tagged FOMO lost $420 this month.”
+- “Your revenge trades had a 28% win rate.”
+- “Your best performance happens when you trade fewer than 5 times per day.”
+- “You hold losers 2.4x longer than winners.”
+- “Your post-loss trade size increases by 36%.”
+
+5. AI BEHAVIOR COACH
+
+Add an AI insight layer.
+
+The AI should explain:
+- what changed
+- what behavior caused the result
+- which mistakes repeated
+- which setups worked
+- what the trader should review
+- what risks are increasing
+
+The AI must use actual user data only.
+Do not hallucinate.
+If data is insufficient, say so.
+
+AI output examples:
+- “Your net PnL was positive this week, but 72% of gains came from one trade.”
+- “You became more aggressive after losses. Your average trade size increased after losing trades.”
+- “You traded during high-impact events and lost more than on normal days.”
+- “Your strategy looks profitable only before fees. After fees, it is weak.”
+
+Add disclaimer:
+“This is trading analytics and educational insight, not financial advice.”
+
+6. DATA IMPORT AND ACCOUNT CONNECTION
+
+Support both API connection and manual import.
+
+API connections:
+- Binance
+- Crypto.com
+- Bybit
+- OKX if possible
+
+Manual import:
+- CSV
+- Excel
+- PDF if possible later
+- broker/export files
+
+Imported fields:
+- date/time
+- exchange
+- symbol
+- instrument type
+- spot/futures/options
+- side
+- entry price
+- exit price
+- quantity
+- fees
+- funding
+- realized PnL
+- unrealized PnL
+- leverage
+- margin
+- notes
+- tags
+
+If API support is limited, do not fake data.
+Show “Limited by provider” or “Manual import required.”
+
+7. API STATUS AND SOURCE HEALTH
+
+Add a Source Health screen.
+
+Track:
+- Binance API status
+- Crypto.com API status
+- CoinGecko status
+- data provider status
+- websocket status
+- last successful sync
+- latency
+- failed requests
+- fallback provider usage
+
+Status labels:
+- Operational
+- Degraded
+- Delayed
+- Stale
+- Outage
+- Fallback active
+
+Show source freshness everywhere:
+- source name
+- last update time
+- data delay
+- whether primary or fallback was used
+
+8. FUNDAMENTAL AND PROJECT ANALYSIS
+
+Add crypto fundamental/project-health analysis.
+
+Use low-cost/free sources where possible:
+- CoinGecko
+- DefiLlama
+- GitHub public repo data
+- official project links
+- official exchange research pages
+
+Show for each coin:
+- price and market data
+- volume
+- market cap
+- circulating supply
+- token description
+- official website
+- social links
+- contract address
+- exchange availability
+- derivatives availability if available
+- TVL if DeFi-related
+- fees/revenue if available
+- open interest if available
+- GitHub activity if available
+- latest official updates
+
+Clearly label every data source.
+
+9. NEWS AND RESEARCH MODULE
+
+Add a lightweight news/research module.
+
+Do not make the app look like a news website.
+
+Show:
+- top 3 news items affecting user holdings
+- top 3 news items affecting user exchanges
+- top 3 macro events in the next 24 hours
+
+Each item must show:
+- source
+- timestamp
+- related asset
+- short summary
+- link to original source
+- relevance reason
+
+Priority:
+1. official exchange announcements
+2. official project updates
+3. trusted research sources
+4. optional paid news APIs later
+
+Add “verbal summary” mode:
+- short spoken-style explanation
+- simple language
+- why this matters
+- possible risk impact
+
+10. ECONOMIC CALENDAR
+
+Add global macro calendar support.
+
+Show:
+- high-impact events
+- country/region
+- event time in user timezone
+- previous / forecast / actual if available
+- expected impact level
+- related asset classes
+
+Overlay macro events on the trading calendar.
+
+Allow analysis:
+- trading performance on event days
+- trading performance before/after events
+- losses linked to macro-event windows
+
+11. USER INTERFACE
+
+The UI must be:
+- calendar-first
+- clean
+- business-grade
+- mobile-friendly
+- easy to navigate
+- not overloaded
+
+Main navigation:
+- Dashboard
+- Calendar
+- Trades
+- Behavior
+- Risk
+- News
+- Fundamentals
+- Source Health
+- Settings
+
+Theme support:
+- light mode
+- dark mode
+- high-contrast mode
+
+Language support:
+- English
+- Spanish
+- Arabic with full RTL layout
+
+Accessibility:
+- readable font sizes
+- high contrast
+- keyboard navigation on web
+- screen-reader labels
+- charts with text summaries
+
+12. SAAS FEATURES
+
+Add SaaS structure:
+
+Plans:
+- Lite
+- Pro
+- Business
+
+Lite:
+- manual import
+- basic calendar
+- basic PnL
+- limited behavior metrics
+
+Pro:
+- API sync
+- full behavior engine
+- AI insights
+- news and macro overlays
+- advanced reports
+
+Business:
+- multi-account
+- team dashboard
+- export reports
+- advanced risk analytics
+
+Do not say the app is 100% free.
+Say:
+“Lite version is free.”
+
+13. REPORTING
+
+Add exportable reports:
+
+- daily trading report
+- weekly performance review
+- monthly behavior report
+- strategy performance report
+- tax-support export
+- entrepreneur-style income report
+
+Reports should include:
+- PnL
+- fees
+- funding
+- behavior score
+- risk score
+- best/worst setups
+- repeated mistakes
+- key recommendations
+
+14. SECURITY
+
+This is financial data.
+
+Requirements:
+- no API keys in frontend
+- backend secure vault for API keys
+- read-only API permissions by default
+- encryption at rest
+- encryption in transit
+- rate limiting
+- audit logs
+- user data deletion
+- export user data
+- clear privacy policy
+
+15. TECHNICAL REQUIREMENTS
+
+Before coding, provide:
+- recommended stack
+- database schema
+- app architecture
+- screen map
+- data flow
+- API providers
+- what can be built free
+- what requires paid APIs
+- implementation phases
+
+Use:
+- PostgreSQL for relational trading data
+- secure backend API
+- background sync jobs
+- websocket data where possible
+- caching layer for market/news data
+- robust error handling
+
+16. TESTING
+
+Add tests for:
+- PnL calculations
+- fee calculations
+- funding calculations
+- CSV import
+- Excel import
+- behavior scoring
+- calendar aggregation
+- API health status
+- fallback source logic
+
+17. FINAL DELIVERABLE
+
+Build the MVP with:
+- authentication
+- user dashboard
+- interactive trading calendar
+- manual trade import
+- trade ledger
+- behavior tagging
+- behavior analytics
+- basic AI insights
+- source health screen
+- news/research digest
+- fundamental coin page
+- light/dark/high-contrast themes
+- English/Spanish/Arabic RTL support
+- Android + web deployment readiness
+
+Be transparent.
+Do not fake premium data.
+If data is unavailable, mark it clearly.
